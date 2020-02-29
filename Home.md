@@ -1,4 +1,5 @@
 1)	This is the front page of the static web page I have created with HTML, CSS, BOOTSTRAP with no functionalities added. This page is my personal blog which includes posts posted by me related to computer information mostly.
+![](1.jpg)
  
 
 2) In this part of page I added subscribe email part at side bar along with some social where we can connect and my personal twitter given to connect and some posts related to online tutorials and universities information are given in container at left side.
